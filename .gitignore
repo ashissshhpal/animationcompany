@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules/
+dist/
+dist-ssr/
+build/
+.output/
+.vinxi/
+.tanstack/**
+.nitro/
+.vscode/
+node_modules/
+*.local
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment files (do NOT commit secrets)
+.env
+.env.*
+!.env.example
+
+# Vercel / build caches
+.vercel
+.vite
+.cache
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+
+# OS and miscellaneous
+Thumbs.db
+
